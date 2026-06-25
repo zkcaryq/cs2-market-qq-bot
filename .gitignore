@@ -1,0 +1,9 @@
+.env
+.cache/
+build/
+node_modules/
+bot.log
+bot.err.log
+*.log
+.opencode/node_modules/
+机器人自测报告*.xlsx
